@@ -746,7 +746,25 @@ img {
   padding-top: 24px;
 }
 
+@media (max-width: 1200px) {
+  .hero-inner {
+    flex-direction: column-reverse;
+  }
+}
+
+@media (max-width: 980px) {
+  .nav-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+}
+
 @media (max-width: 768px) {
+   .nav-links {
+    grid-template-columns: 1fr;
+  }
+
   h1 {
     font-size: 40px;
   }
@@ -783,7 +801,24 @@ img {
   }
 }
 
+@media (max-width: 680px) {
+  .hero-image {
+    max-width: 65%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .playbook-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+}
+
 @media (max-width: 480px) {
+ 
+
   h1 {
     font-size: 34px;
   }
